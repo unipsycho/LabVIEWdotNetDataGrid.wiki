@@ -12,7 +12,10 @@ Place a .NET DataGrid control on the front panel
 
 Initialize the DataGrid Class using the .net control reference
 
+![Choose DataGridView](https://github.com/unipsycho/LabVIEWdotNetDataGrid/blob/v0.1/documentation/img/Select%20DataGridView.jpg)
+
 Add all column definitions
+
 
 Add data as rows (in either string or cluster format)
 
