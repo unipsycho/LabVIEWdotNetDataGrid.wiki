@@ -7,6 +7,7 @@ OpenG is used for several variant data inspectors
 #Usage
 See the example code. Four simple steps to use it:
 Place a .NET DataGrid control on the front panel
+
 ![Insert .NET Control](https://github.com/unipsycho/LabVIEWdotNetDataGrid/blob/v0.1/documentation/img/Insert%20.NET%20Control.jpg)
 
 Initialize the DataGrid Class using the .net control reference
