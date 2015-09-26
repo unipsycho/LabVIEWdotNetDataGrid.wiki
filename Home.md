@@ -11,6 +11,9 @@ See the example code. Four simple steps to use it:
 * 3-Add all column definitions
 * 4-Add data as rows (in either string or cluster format)
 
+![Insert .NET Control](https://github.com/unipsycho/LabVIEWdotNetDataGrid/blob/v0.1/documentation/img/Insert%20.NET%20Control.jpg)
+
+
 #Data Types
 Currently, there are several datatypes supported:
 * Strings
