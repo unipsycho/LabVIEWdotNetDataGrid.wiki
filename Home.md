@@ -6,10 +6,10 @@ OpenG is used for several variant data inspectors
 
 #Usage
 See the example code. Four simple steps to use it:
-1 Place a .NET DataGrid control on the front panel
-2 Initialize the DataGrid Class using the .net control reference
-3 Add all column definitions
-4 Add data as rows (in either string or cluster format)
+1) Place a .NET DataGrid control on the front panel
+2) Initialize the DataGrid Class using the .net control reference
+3) Add all column definitions
+4) Add data as rows (in either string or cluster format)
 
 #Data Types
 Currently, there are several datatypes supported:
