@@ -13,15 +13,15 @@ See the example code. Four simple steps to use it:
 
 #Data Types
 Currently, there are several datatypes supported:
--Strings
--Booleans
--Numbers
--Timestamps
--Images
+*Strings
+*Booleans
+*Numbers
+*Timestamps
+*Images
 
 #Events
--Cell Edit Ended - This single event is used currently as a sample for callback events.
--Cell Value Changed - Works but errors currently on custom datatypes. Need to handle errors and extend this event
+*Cell Edit Ended - This single event is used currently as a sample for callback events.
+*Cell Value Changed - Works but errors currently on custom datatypes. Need to handle errors and extend this event
 
 Adding new Events to the code
 >Events are created during initialization and registered as user events. in order to get the event structure to see the new events, the "registeredEvents" property needs to be updated with a new control when more are added to the array. This enables them to be visible to the event structure when opened from the class property.
