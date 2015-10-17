@@ -1,1 +1,1 @@
-ructure when opened from the class property.
+Future usage and details to be added here.
